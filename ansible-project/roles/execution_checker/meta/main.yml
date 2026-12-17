@@ -1,0 +1,16 @@
+
+---
+galaxy_info:
+  author: "DevOps Student"
+  description: "Role demonstrating utilization of all standard role directories"
+  license: "MIT"
+  min_ansible_version: "2.10"
+  platforms:
+    - name: Ubuntu
+      versions:
+        - jammy
+        - noble
+
+
+dependencies: []
+

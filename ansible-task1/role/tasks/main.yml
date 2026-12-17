@@ -1,0 +1,12 @@
+---
+- name: Install Nginx package and update cache
+  ansible.builtin.package:
+    name: nginx
+    state: present
+    update_cache: true
+
+- name: Ensure Nginx service is started and enabled
+  ansible.builtin.service:
+    name: nginx
+    state: started
+    enabled: true
